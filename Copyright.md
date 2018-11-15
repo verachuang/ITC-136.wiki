@@ -1,6 +1,6 @@
 # Copyright for ITC-136: Explanation of the GPL 3
 
-### GPL is widely used and known license in Open Source community. 
+## GPL is widely used and known license in Open Source community. 
 
 **Pros:**
 It is first Copyleft license created for the open source community.
