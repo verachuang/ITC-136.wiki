@@ -1,8 +1,6 @@
 # Copyright for ITC-136: Explanation of the GPL 3
 
-Write a wiki page explaining what this license allows you to do with your code and how others can (or can't) use or copy your code.
-
-GPL is widely used and known license in Open Source community. GPL gives freedom and not free software. 
+### GPL is widely used and known license in Open Source community. However, GPL gives freedom and not free software. 
 
 **Pros:**
 It is first Copyleft license created for the open source community.
