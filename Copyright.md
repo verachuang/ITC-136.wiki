@@ -6,7 +6,7 @@ GPL is widely used and known license in Open Source community. GPL gives freedom
 
 **Pros:**
 It is first Copyleft license created for the open source community.
-Open source product itself will tempt the users to try and use it. Open Source Business Model wants people to use the product but pay for the commercial license or support. MySQL is a good example, It is widely used but commercial products has to pay for the enterprise edition.
+Open source product itself will tempt the users to try and use it. Open Source Business Model wants people to use the product but pay for the commercial license or support. MySQL is a good example, It is widely used but commercial products have to pay for the enterprise edition.
 
 **Cons:**
 If GPL licensed product is used in any commercial product then the entire product has to be released as open source. Most of the companies set a ban to use GPL product.
