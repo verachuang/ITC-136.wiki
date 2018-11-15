@@ -14,4 +14,4 @@ Open source product itself will tempt the users to try and use it. Open Source B
 If GPL licensed product is used in any commercial product then the entire product has to be released as open source. Most of the companies set a ban to use GPL product.
 
 
-GPL is good for product owners but may not for users. Small and Medium business owners or startup companies anyways can't use this as they can not afford it.
+GPL is good for product owners but may not for users. Small and Medium business owners or startup companies can't use this as they can't afford it.
