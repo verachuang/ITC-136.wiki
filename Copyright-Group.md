@@ -1,6 +1,6 @@
 # Copyright for ITC-136: Explanation of the GPL 3
 
-Licensing and Copyright Lab Assignment
+### Licensing and Copyright Lab Assignment
 FALL 2018  ITC 136
 
 The C.F.W.A.N. Team’s License Agreement.
