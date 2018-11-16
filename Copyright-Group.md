@@ -7,11 +7,7 @@ The C.F.W.A.N. Team’s License Agreement.
 
 Authors:
 
-Carlos Hernandez
-Fikirte Mulugeta
-Weiting Chuang
-Aaron Lewis
-Nebiyat Gidey
+Carlos Hernandez, Fikirte Mulugeta, Weiting Chuang, Aaron Lewis, Nebiyat Gidey
 
 
 / \  
